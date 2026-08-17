@@ -231,6 +231,7 @@ Windows / Linux / macOS 三平台适配（macOS 日常验证；其余经单元�
 
 ## 🔗 友情链接
 
+- [dsh-skill-sidebar 技能面板](https://github.com/lnyuqian/dsh-skill-sidebar)：右侧边栏「技能」选项卡扩展插件——扫描本机技能目录（`.agents`/`.codex`/`.claude`/`.opencode`）列出全部技能，4-6 字功能短语 + 目录标签 + 一键复制调用 + 置顶 + 默认自动打开 + 每周刷新；源码副本见本仓库 [`extensions/dsh-skill-sidebar/`](./extensions/dsh-skill-sidebar/)
 - [dsh-tianshu-tui](https://github.com/huiliyi37/dsh-tianshu-tui)：DeepSeek Harness 交互式终端 UI 插件（渲染核心由自研 harness agent Tianshu-Tui 演进而来），在官方基础上增加 TDD 与证据门等工作流
 - [dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI)：Claude Code 风格全屏交互终端插件——像素鲸鱼顶栏、实时工作状态行、思考流式展开、双击 Esc 回滚、上下文进度条 + TPS 仪表，npm 一键安装
 - [dshfind 插件超市](https://dshfind.com/zh/plugins)：三方插件市场——GitHub topic `dsh-plugin` 下的公开仓库清单，每日同步 star、贡献者与增长数据

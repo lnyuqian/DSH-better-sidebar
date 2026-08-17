@@ -40,4 +40,11 @@ export const builtinTabPlugins: readonly PluginEntry[] = [
     // the install line installs the prerequisite first, then the plugin.
     install: 'cd ~/.dsh && dsh plugin --profile web add dsh-better-sidebar && dsh plugin --profile web add git+https://github.com/ChenRuoT/dsh-sidebar-qa.git',
   },
+  {
+    id: 'dsh-skill-sidebar',
+    name: 'dsh-skill-sidebar 技能面板',
+    url: 'https://github.com/lnyuqian/dsh-skill-sidebar',
+    description: () => t('pluginSkillSidebarDesc'),
+    install: 'cd ~/.dsh && dsh plugin --profile web add dsh-better-sidebar && dsh plugin --profile web add git+https://github.com/lnyuqian/dsh-skill-sidebar.git',
+  },
 ]

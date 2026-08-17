@@ -249,6 +249,7 @@ export const zh = {
   pluginSentinelDesc: '条件驱动的 agent 唤醒系统：文件/进程/端口/HTTP/命令/webhook 传感器，条件达成自动唤醒休眠会话；注册「哨兵」Tab 展示服务器全局监控表',
   pluginSidebarQaDesc: '基于 better-sidebar 的划选提问tab分页: 对话划选 → 右侧面板提问 → 同工作区独立追问会话（❓追问·主题）：快速无思考模型压缩主对话上下文后与引文一起注入，不打断主对话；追问可嵌套、可继续、可归档',
   pluginVideoPreviewDesc: '在 better-sidebar 编辑器内联预览视频文件（.mp4/.webm/.mov/.mkv/.avi 等），自带支持 HTTP Range（206）的 /video 宿主路由，可拖动进度条、不受 20MB mediaLimit 限制',
+  pluginSkillSidebarDesc: '技能面板 Tab：扫描本机技能目录（.agents/.codex/.claude/.opencode）列出全部技能，4-6 字功能短语 + 目录标签 + 一键复制调用 + 置顶 + 自动打开 + 每周刷新',
 }
 
 /** The en dictionary (key-set-equal to zh, enforced by the type annotation). */
@@ -491,6 +492,7 @@ export const en: Record<keyof typeof zh, string> = {
   pluginSentinelDesc: 'Condition-driven agent wakeup: file/process/port/http/command/webhook sensors wake dormant sessions when conditions fire; registers a "Sentinel" tab with the server-wide watch table',
   pluginSidebarQaDesc: 'Select-and-ask: Select conversation text → ask in the right-side panel → a dedicated follow-up session (❓追问) in the same workspace; a fast no-thinking model compresses the main context and injects it with the quote, without interrupting the main conversation. Follow-ups nest, continue, and archive',
   pluginVideoPreviewDesc: 'Inline video preview (.mp4/.webm/.mov/.mkv/.avi etc.) for the better-sidebar editor, backed by a dedicated /video host route with HTTP Range (206) support — scrubbing works and files are not capped by the 20MB mediaLimit',
+  pluginSkillSidebarDesc: 'Skills panel tab: scans local skill dirs (.agents/.codex/.claude/.opencode) and lists every skill with short 4-6 char feature phrases, directory tags, one-click copy-to-invoke, pin-to-top, auto-open, weekly refresh',
 }
 
 /**
